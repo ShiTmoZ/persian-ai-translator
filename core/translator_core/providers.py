@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import re
 from abc import ABC, abstractmethod
 from typing import Any
@@ -771,7 +772,14 @@ class GeminiProvider(BaseLLMProvider):
             payload["systemInstruction"] = {"parts": [{"text": "\n\n".join(system_chunks)}]}
 
         url = f"{self.BASE_URL}/models/{model}:generateContent"
-        resp = await self._client.post(url, params={"key": self.api_key}, json=payload)
+        resp: httpx.Response | None = None
+        for attempt in range(3):
+            resp = await self._client.post(url, params={"key": self.api_key}, json=payload)
+            if resp.status_code not in (429, 500, 502, 503, 504) or attempt == 2:
+                break
+            await asyncio.sleep(1.5 * (attempt + 1))
+
+        assert resp is not None
         if resp.status_code >= 400:
             raise ProviderError(f"Gemini API error {resp.status_code}: {resp.text[:300]}")
         data = resp.json()
@@ -779,7 +787,14 @@ class GeminiProvider(BaseLLMProvider):
         if not candidates:
             raise ProviderError(f"Gemini returned no candidates: {data}")
         parts = ((candidates[0].get("content") or {}).get("parts")) or []
-        text = "".join(p.get("text", "") for p in parts if isinstance(p, dict))
+        visible_parts = [
+            p.get("text", "")
+            for p in parts
+            if isinstance(p, dict) and not p.get("thought")
+        ]
+        text = "".join(visible_parts).strip()
+        if not text:
+            text = "".join(p.get("text", "") for p in parts if isinstance(p, dict)).strip()
         if not text:
             raise ProviderError(f"Gemini candidate contained no text: {data}")
         return text

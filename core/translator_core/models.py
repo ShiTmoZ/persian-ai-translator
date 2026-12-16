@@ -54,7 +54,7 @@ class TranslationConfig(BaseModel):
     api_key: str = ""
     api_model: str = ""
     gemini_api_key: str = ""
-    gemini_model: str = "gemini-3.8-flash"
+    gemini_model: str = "gemini-3.5-flash-lite"
     libretranslate_url: str = "https://libretranslate.com"
     libretranslate_api_key: str = ""
     deepl_api_key: str = ""

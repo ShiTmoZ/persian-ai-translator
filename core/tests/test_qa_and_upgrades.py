@@ -195,7 +195,7 @@ def test_backward_compat_config_and_cache_key_with_genre(tmp_path: Path) -> None
     cfg = load_config(legacy_cfg_path)
     assert cfg.genre_profile == GenreProfile.GENERAL
     assert cfg.enable_post_qa is True
-    assert cfg.gemini_model == "gemini-3.8-flash"
+    assert cfg.gemini_model == "gemini-3.5-flash-lite"
     assert cfg.analysis_model == ""
 
     k1 = build_cache_key(
@@ -679,6 +679,54 @@ async def test_glossary_prompt_compact_and_retry_fallback(
         assert entries[0].target_term == "تله‌اسکرین"
     finally:
         await engine.aclose()
+
+
+@pytest.mark.asyncio
+async def test_gemini_provider_filters_thought_parts_and_retries_503(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from translator_core.providers import GeminiProvider
+
+    attempts = {"count": 0}
+
+    async def fake_sleep(_delay: float) -> None:
+        return None
+
+    monkeypatch.setattr("translator_core.providers.asyncio.sleep", fake_sleep)
+
+    def handler(_request: httpx.Request) -> httpx.Response:
+        attempts["count"] += 1
+        if attempts["count"] == 1:
+            return httpx.Response(503, json={"error": {"message": "high demand"}})
+        return httpx.Response(
+            200,
+            json={
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {"thought": True, "text": "internal reasoning..."},
+                                {"text": "سلام دنیا"},
+                            ]
+                        }
+                    }
+                ]
+            },
+        )
+
+    client = httpx.AsyncClient(transport=httpx.MockTransport(handler))
+    provider = GeminiProvider(api_key="test-key", client=client)
+    try:
+        out = await provider.generate(
+            model="gemini-3.5-flash-lite",
+            messages=[{"role": "user", "content": "Hello world"}],
+        )
+        assert attempts["count"] == 2
+        assert out == "سلام دنیا"
+    finally:
+        await provider.aclose()
+        await client.aclose()
+
 
 
 

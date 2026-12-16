@@ -17,26 +17,33 @@ interface SettingsModalProps {
 
 const OPENAI_PRESETS = [
   {
-    label: "OpenRouter (:free)",
+    label: "OpenRouter (Gemma 4 31B Free)",
     api_base_url: "https://openrouter.ai/api/v1",
-    api_model: "openrouter/free",
+    api_model: "google/gemma-4-31b-it:free",
+  },
+  {
+    label: "OpenRouter (GLM 5.3 Free)",
+    api_base_url: "https://openrouter.ai/api/v1",
+    api_model: "z-ai/glm-5.3:free",
+  },
+  {
+    label: "Groq (Llama 3.3 70B Free)",
+    api_base_url: "https://api.groq.com/openai/v1",
+    api_model: "llama-3.3-70b-versatile",
   },
   {
     label: "DeepSeek",
     api_base_url: "https://api.deepseek.com/v1",
     api_model: "deepseek-chat",
   },
-  {
-    label: "Groq",
-    api_base_url: "https://api.groq.com/openai/v1",
-    api_model: "llama-3.3-70b-versatile",
-  },
 ] as const;
 
 const GEMINI_PRESETS = [
-  { label: "gemini-3.8-flash (Free Tier)", model: "gemini-3.8-flash" },
-  { label: "gemini-3.5-flash-lite (Free Tier)", model: "gemini-3.5-flash-lite" },
-  { label: "gemini-2.5-pro", model: "gemini-2.5-pro" },
+  { label: "gemini-3.5-flash-lite (Fast Free Tier)", model: "gemini-3.5-flash-lite" },
+  { label: "gemini-3.5-flash (Best Literary Free Tier)", model: "gemini-3.5-flash" },
+  { label: "gemini-3-flash-preview (Free Tier)", model: "gemini-3-flash-preview" },
+  { label: "gemini-3.8-flash", model: "gemini-3.8-flash" },
+  { label: "gemma-4-31b-it (Open Weights Free)", model: "gemma-4-31b-it" },
 ] as const;
 
 const DEEPL_ENDPOINTS = [
