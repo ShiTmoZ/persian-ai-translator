@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "translator_core"
+version = "0.1.0"
+description = "Shared English-to-Persian local-first AI translation engine, storage, prompts, and subtitle utilities."
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27.0",
+    "pydantic>=2.0.0",
+    "pysubs2>=1.7.0",
+]
+
+[project.scripts]
+translator-core = "translator_core.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["translator_core*"]
+
+[tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "function"

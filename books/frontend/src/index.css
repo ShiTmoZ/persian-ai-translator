@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme="dark"] {
+  --bg-canvas: #0f1217;
+  --bg-surface: #171b22;
+  --bg-elevated: #1e242e;
+  --bg-trans: rgba(59, 130, 246, 0.08);
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --text-primary: #ece9e1;
+  --text-secondary: #a1a9b8;
+  --text-muted: #70798a;
+  --accent: #60a5fa;
+  --accent-solid: #2563eb;
+  --accent-soft: rgba(96, 165, 250, 0.16);
+  --code-bg: #13171f;
+  --table-head: #1d232d;
+}
+
+[data-theme="sepia"] {
+  --bg-canvas: #f5efe4;
+  --bg-surface: #fcf9f2;
+  --bg-elevated: #efe6d5;
+  --bg-trans: rgba(37, 99, 235, 0.055);
+  --border-subtle: rgba(65, 52, 35, 0.12);
+  --border-strong: rgba(65, 52, 35, 0.24);
+  --text-primary: #211d17;
+  --text-secondary: #595043;
+  --text-muted: #827664;
+  --accent: #1d4ed8;
+  --accent-solid: #1d4ed8;
+  --accent-soft: rgba(29, 78, 216, 0.1);
+  --code-bg: #ebe2d2;
+  --table-head: #e9dfd0;
+}
+
+[data-theme="light"] {
+  --bg-canvas: #f7f8fa;
+  --bg-surface: #ffffff;
+  --bg-elevated: #eef1f5;
+  --bg-trans: rgba(37, 99, 235, 0.045);
+  --border-subtle: rgba(15, 23, 42, 0.09);
+  --border-strong: rgba(15, 23, 42, 0.18);
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --accent: #2563eb;
+  --accent-solid: #2563eb;
+  --accent-soft: rgba(37, 99, 235, 0.1);
+  --code-bg: #f1f5f9;
+  --table-head: #f1f5f9;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.persian-text {
+  font-family: "Vazirmatn", "Tahoma", "Segoe UI", sans-serif;
+  direction: rtl;
+  unicode-bidi: plaintext;
+  text-align: right;
+  line-height: 1.95;
+}
+
+.english-prose {
+  font-family: "Literata", "Georgia", "Cambria", "Times New Roman", serif;
+  direction: ltr;
+  unicode-bidi: plaintext;
+  text-align: left;
+  line-height: 1.75;
+}
+
+.preserved-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.preserved-table th,
+.preserved-table td {
+  border: 1px solid var(--border-subtle);
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+}
+
+.preserved-table th {
+  background-color: var(--table-head);
+  font-weight: 600;
+}

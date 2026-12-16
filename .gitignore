@@ -1,0 +1,43 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+books/frontend/node_modules/
+books/frontend/dist/
+*.tsbuildinfo
+
+# Player binary (auto-downloaded via player/setup_mpv.py)
+player/bin/
+*.dll
+
+# Local runtime data, databases, exports & downloaded models
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.dat
+*.onnx
+
+# Secrets & OS artifacts
+.env
+.env.*
+*.log
+Thumbs.db
+.DS_Store

@@ -1,0 +1,360 @@
+<start_of_turn>user
+You are a professional English (en) to Persian (fa) translator. Your goal is to accurately convey the meaning and nuances of the original English text while adhering to Persian grammar, vocabulary, and cultural sensitivities. Produce only the Persian translation, without any additional explanations or commentary.
+
+Please translate the following English (en) text into Persian (fa):
+
+Late October mist drifted along the stone canal as Darab unlocked the archive gate. Inside, brass lamps cast pale halos over shelves of water-stained ledgers and copper astrolabes waiting to be cataloged before winter.
+<end_of_turn>
+<start_of_turn>model
+مه اواخر اکتبر روی آب‌راه سنگی می‌خزید که داراب قفل درِ بایگانی را گشود. درون ساختمان، چراغ‌های برنجی هاله‌ای کم‌رنگ بر قفسه‌های دفاتر نم‌کشیده و اسطرلاب‌های مسی می‌تاباندند که پیش از رسیدن زمستان باید فهرست‌بندی می‌شدند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+"Don't bother lecturing me about patience," Mina snapped, setting the cracked porcelain cup onto the saucer. "We waited three summers for that dam to bring water back to the orchard, and all we got was dust."
+<end_of_turn>
+<start_of_turn>model
+مینا فنجان چینیِ ترک‌خورده را روی نعلبکی گذاشت و با تندی گفت: «زحمت نکش برای من از صبر موعظه کنی. سه تابستان چشم‌انتظار آن سد ماندیم تا آب به باغ برگردد، و نصیبمان فقط گردوخاک شد.»
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+The mountain observatory sat above the timberline, where thin air sharpened every distant star into a cold needle of light. Even the wind seemed careful not to rattle the dome's shutter before dawn.
+<end_of_turn>
+<start_of_turn>model
+رصدخانه کوهستانی بالاتر از خط رویش درختان قرار داشت؛ جایی که هوای رقیق هر ستاره دورافتاده را به سوزن سردی از نور بدل می‌کرد. حتی باد هم گویی مراقب بود پیش از سپیده‌دم دریچه گنبد را به صدا درنیاورد.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Between the railway embankment and the salt marsh lay a row of abandoned brick kilns, their chimneys blackened by decades of coal smoke and nested over by wild pigeons.
+<end_of_turn>
+<start_of_turn>model
+میان خاکریز راه‌آهن و شورهزار، ردیفی از کوره‌های آجرپزی متروکه قرار داشت که دودکش‌هایشان از دود ده‌ها سال زغال‌سنگ سیاه شده بود و کبوترهای وحشی روی آن‌ها لانه ساخته بودند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Every letter she sent from the port carried the faint scent of cardamom and wet cedarwood, as if the harbor itself had pressed its seal onto the folded paper before the mail steamer departed.
+<end_of_turn>
+<start_of_turn>model
+هر نامه‌ای که از بندر می‌فرستاد بوی ملایم هل و چوب سدر خیس می‌داد، گویی خود اسکله پیش از حرکت کشتی پستی مهرش را بر کاغذ تاشده کوبیده بود.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Gradient checkpointing trades approximately 28% additional compute time for a substantial reduction in activation memory during backpropagation across deep transformer blocks (L = 48, d_model = 3840, α = 0.0002).
+<end_of_turn>
+<start_of_turn>model
+نقطه‌گذاری گرادیان حدود ۲۸ درصد زمان محاسباتی بیشتر را در ازای کاهش چشمگیر حافظه فعال‌سازی هنگام پس‌انتشار در بلوک‌های عمیق ترنسفورمر معاوضه می‌کند (L = 48, d_model = 3840, α = 0.0002).
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Empirical evaluation across four held-out benchmarks indicates that mixed-precision quantization preserves 98.4% of baseline perplexity when critical projection matrices retain 6-bit weights while intermediate feed-forward layers use 4-bit encoding (Σ < 0.02) [14].
+<end_of_turn>
+<start_of_turn>model
+ارزیابی تجربی روی چهار بنچمارک تست نشان می‌دهد کوانتیزاسیون با دقت ترکیبی ۹۸.۴ درصد از شاخص سرگشتگی مدل پایه را حفظ می‌کند، مشروط بر آنکه ماتریس‌های تصویرسازی حیاتی وزن‌های ۶ بیتی داشته باشند و لایه‌های پیش‌خور میانی از کدگذاری ۴ بیتی استفاده کنند (Σ < 0.02) [14].
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+In a prospective cohort of 318 patients with chronic kidney disease, daily supplementation with slow-release magnesium reduced vascular calcification progression by 19.6% over twenty-four months (95% CI: 11.2%–27.8%, p < 0.001).
+<end_of_turn>
+<start_of_turn>model
+در یک مطالعه هم‌گروهی آینده‌نگر روی ۳۱۸ بیمار مبتلا به بیماری مزمن کلیوی، مصرف روزانه مکمل منیزیم آهسته‌رهش روند کلسیفیکاسیون عروقی را طی بیست‌وچهار ماه به میزان ۱۹.۶ درصد کاهش داد (فاصله اطمینان ۹۵٪: ۱۱.۲ تا ۲۷.۸ درصد، p < 0.001).
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Cryo-electron microscopy revealed an unexpected conformational shift in the transmembrane helix whenever extracellular calcium fell below 0.8 millimolar, effectively locking the ion channel in a desensitized state.
+<end_of_turn>
+<start_of_turn>model
+میکروسکوپی الکترونی کرایو تغییر آرایش غیرمنتظره‌ای را در مارپیچ تراغشایی آشکار کرد؛ هرگاه غلظت کلسیم برون‌سلولی به کمتر از ۰.۸ میلی‌مولار می‌رسید، کانال یونی عملاً در وضعیت حساسیت‌زدوده قفل می‌شد.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Spectroscopic observations from the infrared interferometer confirm trace methane plumes along the crater rim, though seasonal sublimation of subsurface frost remains the most plausible non-biological explanation [7, 9].
+<end_of_turn>
+<start_of_turn>model
+مشاهدات طیف‌سنجی تداخل‌سنج فروسرخ وجود ستون‌های ردیابی متان در لبه دهانه را تایید می‌کند، هرچند تصعید فصلی یخبندان زیرسطحی همچنان محتمل‌ترین توضیح غیرزیستی به‌شمار می‌رود [7, 9].
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+When deploying an asynchronous FastAPI worker behind Nginx, configure `--proxy-headers`, enforce a strict request timeout of 30 seconds, and wrap SQLite write transactions inside `threading.Lock()` so concurrent requests never trigger `database is locked`.
+<end_of_turn>
+<start_of_turn>model
+هنگام استقرار یک پردازشگر ناهمگام FastAPI پشت Nginx، پرچم `--proxy-headers` را تنظیم کنید، مهلت زمانی دقیق ۳۰ ثانیه‌ای برای درخواست‌ها بگذارید و تراکنش‌های نوشتن در SQLite را درون `threading.Lock()` قرار دهید تا درخواست‌های هم‌زمان هرگز خطای `database is locked` ندهند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Never interpolate untrusted user input directly into shell commands or SQL queries; always pass parameterized tuples to `cursor.execute(sql, params)` and invoke subprocesses using argument lists with `shell=False`.
+<end_of_turn>
+<start_of_turn>model
+هرگز ورودی نامطمئن کاربر را مستقیماً وارد دستورهای شل یا پرس‌وجوهای SQL نکنید؛ همواره تاپل‌های پارامتری را به `cursor.execute(sql, params)` بدهید و زیرفرآیندها را به‌صورت فهرست آرگومان‌ها با `shell=False` فراخوانی کنید.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+To benchmark real GPU throughput in Ollama without hitting the SQLite translation cache, pass `force_refresh=True` and inspect `eval_count / (eval_duration / 1e9)` from the `/api/chat` JSON payload.
+<end_of_turn>
+<start_of_turn>model
+برای سنجش توان عملیاتی واقعی GPU در Ollama بدون برخورد به کش ترجمه SQLite، مقدار `force_refresh=True` را ارسال کنید و عبارت `eval_count / (eval_duration / 1e9)` را از پاسخ JSON مسیر `/api/chat` بخوانید.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Look, I'm not saying your plan won't work, I'm just saying we're two hours out from sunset and half the crew hasn't even checked their flashlights yet.
+<end_of_turn>
+<start_of_turn>model
+ببین، نمی‌گم نقشه‌ات جواب نمی‌ده، فقط می‌گم دو ساعت دیگه آفتاب غروب می‌کنه و نصف تیم هنوز چراغ‌قوه‌هاشون رو هم چک نکردن.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Seriously? You drove forty miles in the pouring rain just to tell me you forgot the spare key on your kitchen counter?
+<end_of_turn>
+<start_of_turn>model
+جدی میگی؟ چهل مایل زیر بارون سیل‌آسا رانندگی کردی اومدی اینجا فقط بگی کلید زاپاس رو روی پیشخوان آشپزخونه جا گذاشتی؟
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Keep your voice down and act natural. The guy in the gray coat by the ticket booth has been staring at us for five minutes straight.
+<end_of_turn>
+<start_of_turn>model
+صداتو بیار پایین و عادی رفتار کن. اون یارو با پالتوی طوسی کنار باجه بلیط پنج دقیقه‌ست داره زل زده به ما.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+No offense, buddy, but that carburetor looks like it survived three world wars and a kitchen blender. Let's tow it before the cops show up.
+<end_of_turn>
+<start_of_turn>model
+ناراحت نشو رفیق، ولی این کاربراتور جوریه که انگار از سه تا جنگ جهانی و یک مخلوط‌کن آشپزخونه جون سالم به در برده! بذار بکسلش کنیم تا پلیس سر نرسیده.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Wait a second — did she actually hand over the ledger, or was she stalling until the auditors walked through the front door?
+<end_of_turn>
+<start_of_turn>model
+یه لحظه صبر کن — واقعاً دفتر کل رو تحویل داد، یا داشت وقت‌کشی می‌کرد تا حسابرس‌ها از درِ جلو بیان تو؟
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Throughout the sixteenth century, maritime cartographers gradually replaced mythical sea monsters along uncharted coastlines with systematic soundings, magnetic declination tables, and coastal elevation profiles.
+<end_of_turn>
+<start_of_turn>model
+در سراسر سده شانزدهم، نقشه‌نگاران دریایی به‌تدریج هیولاهای افسانه‌ای حاشیه سواحل ناشناخته را با عمق‌سنجی‌های منظم، جدول‌های انحراف مغناطیسی و نیم‌رخ‌های ارتفاعی ساحل جایگزین کردند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Cognitive load theory distinguishes between intrinsic difficulty arising from the complexity of a concept itself and extraneous load caused by poorly structured instructional materials.
+<end_of_turn>
+<start_of_turn>model
+نظریه بار شناختی میان دشواری ذاتی که از پیچیدگی خودِ مفهوم سرچشمه می‌گیرد و بار بیرونی که ناشی از ساختار نامناسب مطالب آموزشی است، تمایز قائل می‌شود.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Urban heat islands occur when asphalt roads and concrete rooftops absorb solar radiation throughout the afternoon and release stored thermal energy slowly after nightfall, raising overnight minimum temperatures by 2 to 5 degrees Celsius.
+<end_of_turn>
+<start_of_turn>model
+جزایر گرمایی شهری زمانی شکل می‌گیرند که جاده‌های آسفالتی و پشت‌بام‌های بتنی در طول بعدازظهر تابش خورشید را جذب کرده و انرژی حرارتی ذخیره‌شده را به‌آرامی پس از تاریکی شب آزاد می‌کنند و بدین ترتیب کمینه دمای شبانه را ۲ تا ۵ درجه سانتی‌گراد بالا می‌برند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Unlike centralized bureaucratic empires that relied exclusively on silver coinage, caravan confederations along the steppe frontier built trust networks rooted in shared credit notes, bilingual contracts, and reciprocal hospitality.
+<end_of_turn>
+<start_of_turn>model
+برخلاف امپراتوری‌های دیوان‌سالار متمرکز که منحصراً به سکه‌های نقره متکی بودند، اتحادیه‌های کاروانی در مرزهای استپ شبکه‌های اعتمادی بر پایه برات‌های اعتباری مشترک، قراردادهای دوزبانه و مهمان‌نوازی متقابل بنا نهادند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+When translating idiomatic prose between structurally distant languages, literal word-for-word substitution often destroys rhythm and obscures speaker intent; a skilled translator reconstructs the underlying image so the target reader experiences the same emotional shift.
+<end_of_turn>
+<start_of_turn>model
+هنگام ترجمه نثر اصطلاحی میان زبان‌هایی با ساختار متفاوت، جایگزینی تحت‌اللفظی واژه به واژه اغلب آهنگ کلام را از میان می‌برد و نیت گوینده را مبهم می‌سازد؛ مترجم چیره‌دست تصویر زیرین را چنان بازآفرینی می‌کند که خواننده زبان مقصد همان چرخش عاطفی را تجربه کند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Chapter 1: Shadows Over the Foundry
+Chapter 2: The Glass Ledger
+Section 3.4: Activation Statistics and Quantile Calibration
+Table 2. Comparison of Perplexity and Throughput Across Mixed-Precision Formats
+Figure 5. Memory Bandwidth Utilization vs Context Window Size
+<end_of_turn>
+<start_of_turn>model
+فصل ۱: سایه‌هایی بر فراز ریخته‌گری
+فصل ۲: دفتر کل شیشه‌ای
+بخش ۳.۴: آمارهای فعال‌سازی و کالیبراسیون چندک‌ها
+جدول ۲. مقایسه سرگشتگی و توان عملیاتی در قالب‌های دقت ترکیبی
+شکل ۵. بهره‌وری پهنای باند حافظه در برابر اندازه پنجره کانتکست
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Numbers and symbols check: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9; ۰، ۱، ۲، ۳، ۴، ۵، ۶، ۷، ۸، ۹; 12.5%, $49.99, €120, £85, 37.2°C, ±0.05, ×, ÷, ≤, ≥, ≠, ≈, ∞, α, β, γ, θ, λ, μ, π, σ, Σ, Ω, Δ; "double quotes", «گیومه فارسی», نیم‌فاصله‌ها: می‌خواهم، کتاب‌هایش، خانه‌مان، پژوهش‌گران، برنامه‌نویسی، هم‌توانی، خودبازگشتی، بی‌سابقه.
+<end_of_turn>
+<start_of_turn>model
+بررسی اعداد و نمادها: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9؛ ۰، ۱، ۲، ۳، ۴، ۵، ۶، ۷، ۸، ۹؛ ۱۲.۵٪، ۴۹.۹۹ دلار، ۱۲۰ یورو، ۸۵ پوند، ۳۷.۲ درجه سانتی‌گراد، ±۰.۰۵، ×، ÷، ≤، ≥، ≠، ≈، ∞، α، β، γ، θ، λ، μ، π، σ، Σ، Ω، Δ؛ "گیومه لاتین"، «گیومه فارسی»، نیم‌فاصله‌ها: می‌خواهم، کتاب‌هایش، خانه‌مان، پژوهش‌گران، برنامه‌نویسی، هم‌توانی، خودبازگشتی، بی‌سابقه.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+"Where did you hide the calibration weights?" whispered Soroush as rain hammered the corrugated tin roof. "Right behind the old transformer rack," Leila replied, wiping grease from her wrists. "Grab the SSD and let's clear out before the generator dies."
+<end_of_turn>
+<start_of_turn>model
+سروش زیر ضربه‌های تند باران بر سقف حلبی موج‌دار زمزمه کرد: «وزن‌های کالیبراسیون را کجا قایم کردی؟» لیلا در حالی که گریس مچ دست‌هایش را پاک می‌کرد پاسخ داد: «دقیقاً پشت رک ترانسفورماتور قدیمی. SSD را بردار و قبل از اینکه ژنراتور خاموش شود بزنیم بیرون.»
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+By decoupling vocabulary storage from attention compute through lossless GGUF row pruning, compact workstation GPUs with 8 GB VRAM can retain full 12-billion-parameter translator layers entirely on device memory, eliminating slow PCIe host-memory swaps.
+<end_of_turn>
+<start_of_turn>model
+با جداسازی فضای ذخیره‌سازی واژه‌نامه از محاسبات توجه از طریق هرس بدون افت ردیف‌های GGUF، پردازنده‌های گرافیکی فشرده دسکتاپ با ۸ گیگابایت حافظه ویدئویی می‌توانند تمام لایه‌های مدل مترجم ۱۲ میلیارد پارامتری را یکجا در حافظه کارت نگه دارند و جابه‌جایی‌های کند میان رم سیستم و گذرگاه PCIe را حذف کنند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Photovoltaic microgrids equipped with lithium iron phosphate storage banks stabilized voltage fluctuations across seventeen remote mountain villages during winter storms, cutting diesel generator runtime by 74% compared to the prior baseline year.
+<end_of_turn>
+<start_of_turn>model
+ریز شبکه‌های فتوولتائیک مجهز به بانک‌های ذخیره‌ساز لیتیوم-آهن-فسفات نوسانات ولتاژ را در هفده روستای دورافتاده کوهستانی هنگام طوفان‌های زمستانی پایدار کردند و زمان کارکرد ژنراتورهای دیزلی را نسبت به سال پایه پیشین ۷۴ درصد کاهش دادند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Although lexical ambiguity often resolves once the wider discourse context is supplied, short chapter headings and isolated user interface labels lack neighboring sentences and therefore require strict boundary preservation during inference.
+<end_of_turn>
+<start_of_turn>model
+اگرچه ابهام واژگانی اغلب با ارائه بافت گسترده‌تر گفتمان برطرف می‌شود، اما تیترهای کوتاه فصل‌ها و برچسب‌های مجزای رابط کاربری فاقد جملات همسایه هستند و ازاین‌رو نیازمند حفظ دقیق مرز متن هنگام استنتاج‌اند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+"If the brake caliper seizes halfway down the switchback," Reza yelled over the roaring engine, "downshift into second and aim for the gravel runoff lane—do not touch the handbrake!"
+<end_of_turn>
+<start_of_turn>model
+رضا روی صدای غرش موتور فریاد زد: «اگر وسط پیچ‌خم کالیپر ترمز قفل کرد، معکوس بکش به دنده دو و فرمون رو بگیر سمت شانه خاکی — به ترمز دستی اصلاً دست نزن!»
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Soil microbiologists observed that cover cropping with crimson clover doubled nitrogenase activity in the upper fifteen centimeters of loam while suppressing spring weed emergence without synthetic herbicides.
+<end_of_turn>
+<start_of_turn>model
+میکروبیولوژیست‌های خاک مشاهده کردند که کشت پوششی شبدر قرمز فعالیت آنزیم نیتروژناز را در پانزده سانتی‌متر بالایی خاک لومی دو برابر کرد و هم‌زمان رویش علف‌های هرز بهاره را بدون علف‌کش‌های مصنوعی مهار نمود.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+A well-indexed SQLite database operating in WAL mode comfortably handles hundreds of concurrent read queries from a browser frontend while a single background thread streams batched translation results to disk.
+<end_of_turn>
+<start_of_turn>model
+یک پایگاه‌داده SQLite با ایندکس‌گذاری اصولی در حالت WAL به‌راحتی صدها پرس‌وجوی خواندن هم‌زمان از رابط مرورگر را پاسخ می‌دهد، در حالی که یک ترد پس‌زمینه نتایج دسته‌ای ترجمه را پیوسته روی دیسک ذخیره می‌کند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Between the dusty bookshelves stood an inlaid walnut chest containing brass compasses, yellowed nautical charts, and three unfinished diaries bound in faded green linen.
+<end_of_turn>
+<start_of_turn>model
+میان قفسه‌های خاک‌گرفته کتاب، صندوقچه‌ای از چوب گردوی منبت‌کاری‌شده قرار داشت که پرگارهای برنجی، نقشه‌های دریایی زردشده و سه دفترچه خاطرات ناتمام با جلد کتان سبز رنگ‌پریده در آن نگهداری می‌شد.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Don't give me that innocent look—you swapped the calibration dataset on purpose just to see whether the quality assurance script would catch the extra Greek characters!
+<end_of_turn>
+<start_of_turn>model
+این قیافه مظلومانه رو به خودت نگیر — تو عمداً دیتاست کالیبراسیون رو عوض کردی که ببینی اسکریپت تضمین کیفیت کاراکترهای یونانی اضافه رو مچ‌گیری می‌کنه یا نه!
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+In high-throughput fluid dynamics simulations, adaptive mesh refinement concentrates computational cells along shock fronts and turbulent boundary layers while leaving uniform far-field regions coarse.
+<end_of_turn>
+<start_of_turn>model
+در شبیه‌سازی‌های پربازده دینامیک سیالات، ریزسازی تطبیقی شبکه سلول‌های محاسباتی را در امتداد جبهه‌های موج شوک و لایه‌های مرزی متلاطم متمرکز می‌کند و نواحی یکنواخت میدان دور را درشت‌دانه باقی می‌گذارد.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Legal contracts drafted across jurisdictions frequently embed boilerplate recitals, survival clauses, governing-law stipulations, and severability provisions that require formal, unambiguous Persian terminology rather than conversational paraphrase.
+<end_of_turn>
+<start_of_turn>model
+قراردادهای حقوقی تنظیم‌شده در حوزه‌های قضایی گوناگون غالباً شامل مقدمه‌های استاندارد، بندهای بقای تعهدات، شروط قانون حاکم و مقررات تفکیک‌پذیری هستند که مستلزم واژگان رسمی و بی‌ابهام فارسی به‌جای بازنویسی محاوره‌ای‌اند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Before deploying a custom quantized GGUF weight file into production, always validate checksum integrity, special token indices (`<bos>`, `<eos>`, `<start_of_turn>`, `<end_of_turn>`), and multi-domain translation accuracy against the unpruned baseline.
+<end_of_turn>
+<start_of_turn>model
+پیش از استقرار یک فایل وزن GGUF کوانتایزشده سفارشی در محیط اصلی، همواره یکپارچگی کنترلی، اندیس توکن‌های ویژه (`<bos>`، `<eos>`، `<start_of_turn>`، `<end_of_turn>`) و دقت ترجمه چندحوزه‌ای را در برابر مدل پایه هرس‌نشده راستی‌آزمایی کنید.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+The evening train pulled out of Shiraz Station under a copper sky, carrying crates of dried figs, rolls of handwoven kilim, and students returning to Tehran with half-read physics textbooks tucked beneath their arms.
+<end_of_turn>
+<start_of_turn>model
+قطار عصر زیر آسمانی مسی‌رنگ از ایستگاه شیراز راه افتاد؛ با بارِ جعبه‌های انجیر خشک، رول‌های گلیم دست‌باف و دانشجویانی که با کتاب‌های نیمه‌خوانده فیزیک زیر بغل به تهران بازمی‌گشتند.
+<end_of_turn>
+
+<start_of_turn>user
+Please translate the following English (en) text into Persian (fa):
+
+Cardiac MRI with late gadolinium enhancement detects focal myocardial fibrosis years before ejection fraction declines, enabling early cardioprotective intervention in asymptomatic mutation carriers (sensitivity 91.2%, specificity 94.8%).
+<end_of_turn>
+<start_of_turn>model
+ام‌آرآی قلبی با تقویت تاخیری گادولینیوم فیبروز کانونی میوکارد را سال‌ها پیش از افت کسر جهشی تشخیص می‌دهد و امکان مداخله زودهنگام محافظت قلبی را در ناقلان بدون علامت جهش فراهم می‌سازد (حساسیت ۹۱.۲٪، ویژگی ۹۴.۸٪).
+<end_of_turn>

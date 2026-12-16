@@ -1,0 +1,72 @@
+# Validated QLoRA preset for NVIDIA GeForce RTX 5060 (8GB VRAM, Blackwell, bf16)
+# Effective batch size = per_device_train_batch_size (1) * gradient_accumulation_steps (8) = 8
+
+hardware:
+  target_gpu: "NVIDIA GeForce RTX 5060"
+  architecture: "Blackwell"
+  vram_gb: 8.0
+  supports_bf16: true
+
+model:
+  base_model: "Qwen/Qwen2.5-7B-Instruct"
+  presets:
+    qwen2.5-7b:
+      model_id: "Qwen/Qwen2.5-7B-Instruct"
+      estimated_4bit_weights_gb: 4.35
+      chat_template: "chatml"
+      stop_tokens:
+        - "<|im_end|>"
+        - "<|endoftext|>"
+    gemma-3-4b:
+      model_id: "google/gemma-3-4b-it"
+      estimated_4bit_weights_gb: 2.65
+      chat_template: "gemma"
+      stop_tokens:
+        - "<end_of_turn>"
+        - "<eos>"
+
+quantization:
+  load_in_4bit: true
+  bnb_4bit_quant_type: "nf4"
+  bnb_4bit_use_double_quant: true
+  bnb_4bit_compute_dtype: "bfloat16"
+
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  bias: "none"
+  task_type: "CAUSAL_LM"
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+
+training:
+  output_dir: "finetune/outputs/en-fa-qlora"
+  train_file: "finetune/data/train.jsonl"
+  val_file: "finetune/data/val.jsonl"
+  bf16: true
+  fp16: false
+  per_device_train_batch_size: 1
+  per_device_eval_batch_size: 1
+  gradient_accumulation_steps: 8
+  gradient_checkpointing: true
+  optim: "paged_adamw_8bit"
+  max_seq_length: 1024
+  num_train_epochs: 3
+  learning_rate: 0.0002
+  lr_scheduler_type: "cosine"
+  warmup_ratio: 0.05
+  weight_decay: 0.01
+  max_grad_norm: 0.3
+  logging_steps: 10
+  eval_steps: 100
+  save_steps: 100
+  save_total_limit: 2
+  packing: false
+  seed: 42
